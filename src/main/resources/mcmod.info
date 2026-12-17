@@ -1,0 +1,8 @@
+[{
+  "modid": "fpsboost",
+  "name": "FPS Boost",
+  "description": "Lag reduction: far-mob tick throttle + item merge (no render or mob-count changes) for RLCraft Dregora (1.12.2).",
+  "version": "1.3",
+  "mcversion": "1.12.2",
+  "authorList": ["Tuan"]
+}]

@@ -1,0 +1,22 @@
+buildscript {
+    repositories {
+        jcenter()
+        maven { name = "forge"; url = "https://files.minecraftforge.net/maven" }
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
+    }
+}
+apply plugin: 'net.minecraftforge.gradle.forge'
+
+version = "1.3"
+group = "com.tuan.fpsboost"
+archivesBaseName = "fpsboost"
+
+sourceCompatibility = targetCompatibility = '1.8'
+
+minecraft {
+    version = "1.12.2-14.23.5.2860"
+    runDir = "run"
+    mappings = "stable_39"
+}
